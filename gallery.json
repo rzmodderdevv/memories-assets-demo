@@ -1,0 +1,103 @@
+{
+  "photos": [
+    {
+      "id": "photo-001",
+      "title": "Suasana Kelas di Pagi Hari",
+      "url": "photos/photo-001.webp",
+      "thumbnailUrl": "photos/photo-001.webp",
+      "date": "2026-01-12",
+      "width": 192,
+      "height": 192,
+      "alt": "Ruang kelas kosong yang disinari cahaya matahari pagi.",
+      "visible": true
+    },
+    {
+      "id": "photo-002",
+      "title": "Sudut Perpustakaan",
+      "url": "photos/photo-002.webp",
+      "thumbnailUrl": "photos/photo-002.webp",
+      "date": "2026-01-26",
+      "width": 192,
+      "height": 192,
+      "alt": "Rak buku dan meja belajar di perpustakaan sekolah.",
+      "visible": true
+    },
+    {
+      "id": "photo-003",
+      "title": "Gedung Sekolah",
+      "url": "photos/photo-003.webp",
+      "thumbnailUrl": "photos/photo-003.webp",
+      "date": "2026-02-08",
+      "width": 192,
+      "height": 153,
+      "alt": "Gedung sekolah dengan pepohonan di sekelilingnya.",
+      "visible": true
+    },
+    {
+      "id": "photo-004",
+      "title": "Momen Menjelang Senja",
+      "url": "photos/photo-004.webp",
+      "thumbnailUrl": "photos/photo-004.webp",
+      "date": "2026-02-21",
+      "width": 192,
+      "height": 146,
+      "alt": "Sekelompok teman menikmati suasana senja dari kejauhan.",
+      "visible": true
+    },
+    {
+      "id": "photo-005",
+      "title": "Bunga di Halaman Sekolah",
+      "url": "photos/photo-005.webp",
+      "thumbnailUrl": "photos/photo-005.webp",
+      "date": "2026-03-04",
+      "width": 192,
+      "height": 142,
+      "alt": "Bunga berwarna putih dengan latar langit biru.",
+      "visible": true
+    },
+    {
+      "id": "photo-006",
+      "title": "Meja Belajar",
+      "url": "photos/photo-006.webp",
+      "thumbnailUrl": "photos/photo-006.webp",
+      "date": "2026-03-18",
+      "width": 192,
+      "height": 142,
+      "alt": "Buku catatan dan alat tulis di atas meja belajar.",
+      "visible": true
+    },
+    {
+      "id": "photo-007",
+      "title": "Lapangan Basket",
+      "url": "photos/photo-007.webp",
+      "thumbnailUrl": "photos/photo-007.webp",
+      "date": "2026-04-02",
+      "width": 192,
+      "height": 153,
+      "alt": "Ring basket di lapangan terbuka pada siang hari.",
+      "visible": true
+    },
+    {
+      "id": "photo-008",
+      "title": "Ruang Kelas yang Hangat",
+      "url": "photos/photo-008.webp",
+      "thumbnailUrl": "photos/photo-008.webp",
+      "date": "2026-04-16",
+      "width": 192,
+      "height": 156,
+      "alt": "Ruang kelas dengan meja dan kursi yang diterangi sinar matahari.",
+      "visible": true
+    },
+    {
+      "id": "photo-009",
+      "title": "Langit Sore",
+      "url": "photos/photo-009.webp",
+      "thumbnailUrl": "photos/photo-009.webp",
+      "date": "2026-04-29",
+      "width": 192,
+      "height": 160,
+      "alt": "Langit senja dengan awan berwarna pastel di atas gedung.",
+      "visible": true
+    }
+  ]
+}
